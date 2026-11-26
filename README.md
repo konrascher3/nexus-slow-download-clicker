@@ -23,7 +23,7 @@ the foreground. This script runs **inside the page**:
 
 1. Install a userscript manager such as [Tampermonkey](https://www.tampermonkey.net/).
 2. Open the script and confirm the installation:
-   **[nexus-slow-download.user.js](https://raw.githubusercontent.com/konrascher3/nexus-slow-download-clicker/main/nexus-slow-download.user.js)**
+   **[nexus-slow-download.user.js](https://raw.githubusercontent.com/konrascher3/nexus-slow-download-clicker/master/nexus-slow-download.user.js)**
 3. Tampermonkey updates it automatically when a new version is published.
 
 On recent Chromium-based browsers (Chrome, Brave, Edge) you may also need to
